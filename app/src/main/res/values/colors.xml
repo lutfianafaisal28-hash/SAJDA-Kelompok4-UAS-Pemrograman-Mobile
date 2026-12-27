@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================================= -->
+    <!-- SAJDA BRAND COLOR PALETTE         -->
+    <!-- ================================= -->
+
+    <color name="dark_moss_green">#365006</color>
+    <color name="apple_green">#8DA432</color>
+    <color name="flax">#EFE483</color>
+    <color name="golden_brown">#925F07</color>
+    <color name="bistre">#361A03</color>
+
+
+    <!-- ================================= -->
+    <!-- PRIMARY & SECONDARY COLORS        -->
+    <!-- ================================= -->
+
+    <color name="primary">#365006</color>
+    <color name="primary_dark">#293D05</color>
+    <color name="primary_light">#8DA432</color>
+
+    <color name="secondary">#8DA432</color>
+    <color name="accent">#EFE483</color>
+    <color name="accent_warm">#925F07</color>
+
+
+    <!-- ================================= -->
+    <!-- BACKGROUND COLORS                 -->
+    <!-- ================================= -->
+
+    <color name="background">#F8F8F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0F2E8</color>
+    <color name="surface_green">#EDF1E3</color>
+
+
+    <!-- ================================= -->
+    <!-- TEXT COLORS                       -->
+    <!-- ================================= -->
+
+    <color name="text_primary">#361A03</color>
+    <color name="text_secondary">#756D5B</color>
+    <color name="text_tertiary">#A39C8B</color>
+
+    <color name="text_on_primary">#FFFFFFFF</color>
+    <color name="text_on_accent">#361A03</color>
+
+
+    <!-- ================================= -->
+    <!-- BORDER & DIVIDER                  -->
+    <!-- ================================= -->
+
+    <color name="border">#E3E6D8</color>
+    <color name="divider">#ECEBDD</color>
+
+
+    <!-- ================================= -->
+    <!-- STATUS COLORS                     -->
+    <!-- ================================= -->
+
+    <color name="success">#66812D</color>
+    <color name="warning">#925F07</color>
+    <color name="error">#B3261E</color>
+
+
+    <!-- ================================= -->
+    <!-- ORIGINAL COLORS (PRESERVED)       -->
+    <!-- ================================= -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>

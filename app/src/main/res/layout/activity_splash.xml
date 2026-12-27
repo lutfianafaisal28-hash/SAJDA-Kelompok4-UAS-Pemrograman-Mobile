@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#F7F8F1"
+    android:paddingStart="28dp"
+    android:paddingEnd="28dp"
+    android:paddingTop="24dp"
+    android:paddingBottom="30dp">
+
+    <!-- TOP SPACING -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- LOGO CONTAINER -->
+    <FrameLayout
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        android:background="@drawable/bg_splash_logo"
+        android:foregroundGravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="🕌"
+            android:textSize="55sp"/>
+
+    </FrameLayout>
+
+    <!-- APP NAME -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="SAJDA"
+        android:textColor="#365006"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.14"/>
+
+    <!-- TAGLINE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:text="Temani setiap langkah ibadahmu."
+        android:textColor="#898E7C"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif"
+        android:gravity="center"/>
+
+    <!-- BOTTOM SPACING -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- LOADING INDICATOR -->
+    <ProgressBar
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="120dp"
+        android:layout_height="4dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#8A9B3C"
+        android:progressTint="#8A9B3C"
+        android:progressBackgroundTint="#E4E9D9"/>
+
+    <!-- LOADING TEXT -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Menyiapkan pengalaman terbaik..."
+        android:textColor="#A0A493"
+        android:textSize="11sp"
+        android:fontFamily="sans-serif"/>
+
+</LinearLayout>

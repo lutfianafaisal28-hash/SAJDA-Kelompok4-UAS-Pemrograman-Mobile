@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SAJDA MAIN THEME -->
+
+    <style name="Base.Theme.TugasWaktuSholat"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- PRIMARY -->
+        <item name="colorPrimary">@color/dark_moss_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorPrimaryContainer">@color/surface_green</item>
+        <item name="colorOnPrimaryContainer">@color/dark_moss_green</item>
+
+
+        <!-- SECONDARY -->
+        <item name="colorSecondary">@color/apple_green</item>
+        <item name="colorOnSecondary">@color/bistre</item>
+
+        <item name="colorSecondaryContainer">@color/surface_green</item>
+        <item name="colorOnSecondaryContainer">@color/dark_moss_green</item>
+
+
+        <!-- TERTIARY -->
+        <item name="colorTertiary">@color/flax</item>
+        <item name="colorOnTertiary">@color/bistre</item>
+
+
+        <!-- BACKGROUND -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+
+        <!-- OUTLINE -->
+        <item name="colorOutline">@color/border</item>
+        <item name="colorOutlineVariant">@color/divider</item>
+
+
+        <!-- ERROR -->
+        <item name="colorError">@color/error</item>
+
+
+        <!-- SYSTEM UI -->
+        <item name="android:windowBackground">@color/background</item>
+
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:navigationBarColor">@color/dark_moss_green</item>
+
+        <item name="android:windowActionModeOverlay">true</item>
+
+        <item name="android:colorAccent">@color/apple_green</item>
+
+    </style>
+
+
+    <!-- APPLICATION THEME -->
+
+    <style name="Theme.TugasWaktuSholat"
+        parent="Base.Theme.TugasWaktuSholat" />
+
+</resources>

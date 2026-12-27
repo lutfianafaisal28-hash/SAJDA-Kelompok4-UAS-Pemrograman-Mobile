@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SWITCH DISABLED -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <size
+                android:width="48dp"
+                android:height="28dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="#E2E7D8"/>
+        </shape>
+    </item>
+
+    <!-- SWITCH ON -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <size
+                android:width="48dp"
+                android:height="28dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="#6D842C"/>
+        </shape>
+    </item>
+
+    <!-- SWITCH OFF -->
+    <item>
+        <shape android:shape="rectangle">
+            <size
+                android:width="48dp"
+                android:height="28dp"/>
+            <corners android:radius="20dp"/>
+            <solid android:color="#C9D0BE"/>
+        </shape>
+    </item>
+
+</selector>
